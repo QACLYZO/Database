@@ -1,0 +1,91 @@
+select * from tbl_SalesforceLog_History order by CreatedAt desc
+
+select * from tbl_SalesforceLog where RequestFieldValue = 'QN657779'
+
+select * from DomainMaster_KAE
+select * from tbl_quotation where QutationNo in ('QN704612', 'QN371832')
+select * from tbl_quotation order by id desc
+
+select * from tbl_ClyzoEmployeeMaster where Employee_FirstName = 'Manasi'
+select * from tbl_ClyzoEmployeeMaster where id in ('4930', '4783')
+select * from DomainMaster where DomainName = 'Balkan Pharmaceutilcals SRL' order by ID desc
+select * from tbl_ClyzoEmployeeMaster order by id desc
+select * from tbl_ClyzoEmployeeMaster where Employee_FirstName = 'Kunal'
+
+select * from  DomainMaster_KAE
+
+select * from tbl_SalesforceLog where status = 'Failure' order by CreatedAt desc 
+
+
+select * from domain_name from 
+select * domainmaster 
+select * from tbl_ClyzoEmployeeMaster where email = 'test0101@daouse.com'
+
+select * from vwCOAMSDSTDSDocsExpiry where SupplierProductCode = '101725'
+
+select top 5 * from PlaceOrder with(nolock) where order_number ='OD101399' order by 1 desc
+select * from Cart with(nolock) where id = '8367'
+
+select * from tbl_quotation with(nolock) where cart_id = '8367'
+
+select * from AllowOrder                                                           
+
+SELECT TOP (1000) [Id]
+      ,[UserActivityID]
+      ,[UserName]
+      ,[PageAccessed]
+      ,[IPAddress]
+      ,[UserMachine]
+      ,[TimeAccessed]
+      ,[KAE_Name]
+      ,[CompanyName]
+      ,[UserEmail]
+      ,[KAE_id]
+      ,[ProductName]
+      ,[SupplierCode]
+  FROM [CLYZO].[dbo].[UserActivityPage] ORDER BY ID DESC
+
+
+  SELECT *
+FROM [CLYZO].[dbo].[UserActivityPage]
+WHERE TimeAccessed BETWEEN '2025-11-16 12:00:00.000' AND '2025-11-22 12:00:00.000'
+ORDER BY TimeAccessed;
+
+SELECT *
+FROM [CLYZO].[dbo].[UserActivityPage]
+WHERE TimeAccessed BETWEEN '2025-12-05 12:00:00.000' AND '2025-12-08 12:00:00.000'
+ORDER BY TimeAccessed;
+
+
+select * from tbl_AiSubscribers ORD BY ID DESC
+
+select * from tbl_Quotation ORDER BY ID DESC
+
+select * from Order_Assign 
+
+select * from Order_Invoice
+
+
+
+[{"message":"Email: invalid email address: sangbit,paul@celonlabs.com","errorCode":"INVALID_EMAIL_ADDRESS","fields":["Email"]}]
+
+
+select * from vwGetDomainUser where Company_Name = 'Virchow Biotech Private Limited'
+
+select * from DomainMaster inner join DomainMaster_KAE on DomainMaster.KAEID = DomainMaster_KAE.KAE_ID 
+
+select * from SupplierProductMaster where CAS_Number = '67-64-1'
+
+select * from ClyzoProductMaster
+
+select * from vwGetNondomainuser ORDER BY ID DESC
+
+select * from UserActivityPage ORDER BY ID DESC 
+
+select * from tbl_PartnerContacts
+
+select * from RS_tbl_Query
+
+select * from AI_tbl_RequestCallback ORDER BY ID DESC 
+select * from verifyOtp
+
